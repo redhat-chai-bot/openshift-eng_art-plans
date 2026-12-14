@@ -11,6 +11,7 @@ reviewers:
 - adobes1
 - pruan-rht
 - fgallott
+- shruti-rh
 approvers:
 - jupierce
 - joepvd
@@ -18,6 +19,7 @@ approvers:
 - locriandev
 - ashwindasr
 - fgallott
+- shruti-rh
 emeritus_approvers:
 - sosiouxme
 - thiagoalessio
